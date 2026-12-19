@@ -25,4 +25,4 @@ Building deterministic developer tools, applied computer-vision interfaces, and 
 
 **How I Build:** Incremental commits, zero leaked secrets, automated tests on core logic, and live deployments across all projects.
 
-**Contact:** [singhprataprudra7@gmail.com](mailto:singhprataprudra7@gmail.com) · [GitHub](https://github.com/rudrasingh-io)
+**Contact:** [singhprataprudra7@gmail.com](mailto:singhprataprudra7@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rudrasingh-io/) · [GitHub](https://github.com/rudrasingh-io)
