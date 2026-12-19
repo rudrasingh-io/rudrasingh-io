@@ -1,6 +1,6 @@
 # Rudra Pratap Singh
 
-BTech **Computer Science & Engineering** student at **Woxsen University** (`2025–2029`), based in **Mumbai, India**.  
+BTech student at **Woxsen University** (`2025–2029`), based in **Mumbai, India**.  
 Building full-stack (**MERN**, **FastAPI/Flask**), applied AI/computer vision, and deterministic security systems. Open to **SWE / Full-Stack (MERN) / AI Internships & Early-Career Roles** at startups and product engineering teams.
 
 ---
@@ -21,7 +21,11 @@ Building full-stack (**MERN**, **FastAPI/Flask**), applied AI/computer vision, a
 
 ---
 
-**Stack:** MERN Stack (MongoDB, Express.js, React, Node.js) · Python (FastAPI, Flask) · TypeScript · SQL (MySQL, SQLite) · Docker · GitHub Actions · Pytest · Vitest · Playwright
+### Skills & Stack *(Synced with LinkedIn)*
+- **Core & CS:** Python · TypeScript · JavaScript · Data Structures · Algorithms · REST APIs
+- **Full-Stack (MERN & Python):** MERN Stack · MongoDB · Express.js · React.js · Node.js · FastAPI · Flask
+- **Databases:** SQL · MySQL · SQLite · MongoDB
+- **Security, DevOps & Testing:** Application Security · Docker · GitHub Actions · Pytest · Vitest · Playwright
 
 **How I Build:** Incremental commits, zero leaked secrets, automated tests on core logic, and live deployments across all projects.
 
